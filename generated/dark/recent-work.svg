@@ -124,7 +124,7 @@
     font-weight="400"
     text-anchor="end"
     opacity="1"
-  >2d ago</text>
+  >today</text>
           <line
             x1="28"
             y1="146"
@@ -172,7 +172,7 @@
     font-weight="400"
     text-anchor="end"
     opacity="1"
-  >1w ago</text>
+  >3d ago</text>
           <line
             x1="28"
             y1="179"
